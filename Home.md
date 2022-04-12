@@ -1,8 +1,11 @@
 # Installation
+It is required to have a legal copy of [KSP](https://store.steampowered.com/app/220200/Kerbal_Space_Program/) and the [Making History Expansion](https://store.steampowered.com/app/283740/Kerbal_Space_Program_Making_History_Expansion/).
+
 ## Video
 [Tutorial]()
+
 ## Steps
-It is required to have a legal copy of [KSP](https://store.steampowered.com/app/220200/Kerbal_Space_Program/) and the [Making History Expansion](https://store.steampowered.com/app/283740/Kerbal_Space_Program_Making_History_Expansion/).
+
 1. Download the repo
 2. Drag all the contents to the KSP directory
 
