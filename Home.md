@@ -8,4 +8,4 @@ Welcome to the SeriousPhysX wiki! You can:
 
 The sidebar is your launchpad to lots of helpful resources and thoughtful guides.
 
-![RP1](https://github.com/KSP-RO/RP-0/blob/master/Source/RP-1%20Logo.png?v=4&s=50)
+![GeneKerman](https://imgur.com/IsYdeSo.png?v=4&s=50)
