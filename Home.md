@@ -1,22 +1,16 @@
-# Installation
-It is required to have a legal copy of [KSP](https://store.steampowered.com/app/220200/Kerbal_Space_Program/) and the [Making History Expansion](https://store.steampowered.com/app/283740/Kerbal_Space_Program_Making_History_Expansion/).
+Welcome to the SeriousPhysX wiki! You can:
 
-## Video
-[![Tutorial](https://raw.githubusercontent.com/AlonsoOropeza/SeriousPhysX/main/thumbnail.png)](https://youtu.be/ldBK1RCrIcI)
-[]()
+* __Begin__ by [reading the __introduction to SeriousPhysX__](Introduction-and-Overview).
+* __Learn__ about some of the ↱ [__real-life challenges__](https://github.com/KSP-RO/RealismOverhaul/wiki/False-KSP-Lessons) Realism Overhaul adds to rocketry design.
+* __See__ [what __other mods__](Recommended-Extra-Mods) you can add to RO/RP-1.
+* __Get started__ with the [__installation guides__](Installation).
+* __Join__ the [__RO/RP-1 Discord__](https://discord.gg/V73jjNd).
+* __Check out__ some of the [RP-0/1 playthrough __series on Youtube__](https://github.com/KSP-RO/RP-0/wiki/Youtube-Series).
+* __Read__ the comprehensive [early __career tutorial__](First-Rocket-&-Early-Career-Tutorial).
+* Or __browse__ our [big list of __frequently asked questions__](New-FAQs). 
 
-## Steps
-1. Install a fresh copy of the game.
-2. Go to the KSP main directory.
+The sidebar is your launchpad to lots of helpful resources and thoughtful guides. If you're new to RP-1, reading the "__Getting Started__" section of the sidebar from top to bottom will prepare you well for your first career.
 
-| OS          | Steam default location |
-|-------------|-------------|
-| Windows x86 | C:\Program Files\Steam\SteamApps\common\Kerbal Space Program              |
-| Windows x64 | C:\Program Files (x86)\Steam\SteamApps\common\Kerbal Space Program        |
-| Mac         | ~/Library/Application Support/Steam/steamapps/common/Kerbal Space Program |
-| Linux       | ~/Steam/ <br/> ~/.local/share/Steam/SteamApps/common/Kerbal Space Program <br/> ~/.steam/steam/steamapps/common/ |
-3. Delete the \GameData\Squad\Parts folder.
-4. Delete the \GameData\SquadExpansion\MakingHistory\Parts folder.
-5. Download the lastest [release](https://github.com/AlonsoOropeza/SeriousPhysX/releases).
-6. Drag all the contents into the KSP main directory.
+_Note: Don't skim-read our guides unless you want to miss important details. The [tortoise wins](http://www.read.gov/aesop/025.html) around here._
 
+![RP1](https://github.com/KSP-RO/RP-0/blob/master/Source/RP-1%20Logo.png?v=4&s=50)
