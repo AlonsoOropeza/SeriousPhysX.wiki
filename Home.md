@@ -5,13 +5,16 @@ It is required to have a legal copy of [KSP](https://store.steampowered.com/app/
 [Tutorial]()
 
 ## Steps
-
-1. Download the repo
-2. Drag all the contents to the KSP directory
-
+1. Install a fresh copy of the game.
+2. Go to the KSP directory.
 | OS          | Steam default location |
 |-------------|-------------|
 | Windows x86 | C:\Program Files\Steam\SteamApps\common\Kerbal Space Program              |
 | Windows x64 | C:\Program Files (x86)\Steam\SteamApps\common\Kerbal Space Program        |
 | Mac         | ~/Library/Application Support/Steam/steamapps/common/Kerbal Space Program |
 | Linux       | ~/Steam/ <br/> ~/.local/share/Steam/SteamApps/common/Kerbal Space Program <br/> ~/.steam/steam/steamapps/common/ |
+3. Delete the \GameData\Squad\Parts folder.
+4. Delete the \GameData\SquadExpansion\Parts folder.
+5. Download the repository.
+6. Drag all the contents into the KSP root directory.
+
