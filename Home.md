@@ -6,7 +6,7 @@ It is required to have a legal copy of [KSP](https://store.steampowered.com/app/
 
 ## Steps
 1. Install a fresh copy of the game.
-2. Go to the KSP directory.
+2. Go to the KSP main directory.
 
 | OS          | Steam default location |
 |-------------|-------------|
@@ -17,5 +17,5 @@ It is required to have a legal copy of [KSP](https://store.steampowered.com/app/
 3. Delete the \GameData\Squad\Parts folder.
 4. Delete the \GameData\SquadExpansion\Parts folder.
 5. Download the latest [release](https://github.com/AlonsoOropeza/SeriousPhysX/releases).
-6. Drag all the contents into the KSP root directory.
+6. Drag all the contents into the KSP main directory.
 
