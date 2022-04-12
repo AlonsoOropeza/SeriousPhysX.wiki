@@ -16,6 +16,6 @@ It is required to have a legal copy of [KSP](https://store.steampowered.com/app/
 | Linux       | ~/Steam/ <br/> ~/.local/share/Steam/SteamApps/common/Kerbal Space Program <br/> ~/.steam/steam/steamapps/common/ |
 3. Delete the \GameData\Squad\Parts folder.
 4. Delete the \GameData\SquadExpansion\MakingHistory\Parts folder.
-5. Download the last [release](https://github.com/AlonsoOropeza/SeriousPhysX/releases).
+5. Download the lastest [release](https://github.com/AlonsoOropeza/SeriousPhysX/releases).
 6. Drag all the contents into the KSP main directory.
 
