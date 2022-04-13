@@ -1,10 +1,10 @@
-### About
+### About SeriousPhysX
 
 * __[Home](home)__
 * __[Overview](Overview)__
 * ↱ [Thesis](https://www.overleaf.com/read/gyjycknpstpm)
 
-### Setup
+### SeriousPhysX Setup
 * __[Installation](Installation)__
 
 ### Getting Started
