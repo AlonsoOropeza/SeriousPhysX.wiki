@@ -1,6 +1,6 @@
 Welcome to the SeriousPhysX wiki! You can:
 
-* __Begin__ by [reading the __introduction to SeriousPhysX__](Introduction-and-Overview).
+* __Begin__ by [reading the __overview to SeriousPhysX__](Overview).
 * __Learn__ about the ↱ [__thesis__](https://www.overleaf.com/read/gyjycknpstpm) behind this mod.
 * __Get started__ with the [__installation__ guide](Installation).
 * __Read__ the [__how to play__ tutorial](How-to-Play).
