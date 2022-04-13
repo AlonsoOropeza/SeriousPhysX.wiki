@@ -1,4 +1,3 @@
-# Installation
 It is required to have a legal copy of [KSP](https://store.steampowered.com/app/220200/Kerbal_Space_Program/) and the [Making History Expansion](https://store.steampowered.com/app/283740/Kerbal_Space_Program_Making_History_Expansion/).
 
 ## Video
