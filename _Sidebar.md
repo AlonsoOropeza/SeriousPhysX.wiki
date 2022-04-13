@@ -1,11 +1,11 @@
 ### About SeriousPhysX
 
-* __[SeriousPhysX Wiki Home](home)__
-* __[Introduction and Overview](Introduction-and-Overview)__
-* ↱ [Overleaf Thesis](https://www.overleaf.com/read/gyjycknpstpm)
+* __[Home](home)__
+* __[Overview](Overview)__
+* ↱ [Thesis](https://www.overleaf.com/read/gyjycknpstpm)
 
 ### SeriousPhysX Setup
-* __[Installation Guide](Installation)__
+* __[Installation](Installation)__
 
 ### Getting Started
 * __[FAQs](FAQs)__
